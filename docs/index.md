@@ -2,12 +2,9 @@
 layout: home
 
 hero:
-  name: "湄轩历史社"
+  name: "极限飞盘社"
   text: "福建省莆田第一中学"
-  tagline: "历史即鉴"
-  image:
-    src: /image.png
-    alt: 湄轩历史社
+  tagline: "因为没有翅膀，所以人类向往飞翔"
   actions:
     - theme: brand
       text: 了解社团

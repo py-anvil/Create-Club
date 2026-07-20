@@ -4,8 +4,8 @@ import sidebar from './sidebar'
 export default defineConfig({
   srcDir: 'docs',
   lang: 'zh-Hans',
-  title: '湄轩历史社',  
-  description: '福建省莆田第一中学的历史社',
+  title: '极限飞盘社',  
+  description: '福建省莆田第一中学的飞盘社',
   themeConfig: {
     nav: [
       {
