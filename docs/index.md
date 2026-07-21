@@ -2,9 +2,9 @@
 layout: home
 
 hero:
-  name: "极限飞盘社"
+  name: "创意智造社"
   text: "福建省莆田第一中学"
-  tagline: "因为没有翅膀，所以人类向往飞翔"
+  tagline: "科学技术是第一生产力"
   actions:
     - theme: brand
       text: 了解社团
