@@ -24,20 +24,10 @@
 
 ## 团队成员
 
-<table>
-  <thead>
-    <tr>
-      <th>职位</th>
-      <th colspan="2">姓名</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>社长</td>
-      <td colspan="2">郭安妮</td>
-    </tr>
-  </tbody>
-</table>
+| 职位 | 姓名 |
+| --- | --- |
+| 社长 | 氧气 |
+| 副社长 | 不填选择 |
 
 ## 联系方式
 
