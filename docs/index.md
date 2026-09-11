@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "创意智造社"
   text: "福建省莆田第一中学"
-  tagline: "科学技术是第一生产力"
+  tagline: "我有六台 3D 打印机！台下观众欣喜若狂！"
   actions:
     - theme: brand
       text: 了解社团
