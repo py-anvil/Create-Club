@@ -214,6 +214,11 @@ figure figcaption {
 
 .vp-doc a:hover { color: var(--nord9); }
 
+.VPHomeHero .name,
+.VPHomeHero .text {
+  max-width: none;
+}
+
 .VPNavBar > .divider { display: none !important; }
 
 .VPLocalNavOutlineDropdown > .items {
