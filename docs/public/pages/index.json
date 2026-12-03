@@ -1,0 +1,14 @@
+{
+  "/": {
+    "image": "/pages/home.png",
+    "url": "http://localhost:5173/"
+  },
+  "/about-us/": {
+    "image": "/pages/about-us.png",
+    "url": "http://localhost:5173/about-us/"
+  },
+  "/join-us/": {
+    "image": "/pages/join-us.png",
+    "url": "http://localhost:5173/join-us/"
+  }
+}

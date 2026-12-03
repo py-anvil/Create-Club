@@ -1,42 +1,44 @@
-# 关于我们
+<div class="about-page">
 
-> 在这里介绍社团的基本信息。
+<div class="about-columns">
+
+<div class="about-col about-col-main">
 
 ## 社团简介
 
-创意智造社 · 激光造物社 · 3D 打印社 是福建省莆田一中的科技社团，在这里，我们互帮互助，在这里我们共同进步
+创意智造社 · 激光造物社 · 3D 打印社 是福建省莆田一中的科技社团，在这里，我们互帮互助，在这里我们共同进步。
 
-## 社团概况
+## 社团一览
 
-### 创意智造社
+<div class="club-cards">
 
-- 位置：4#713
+<div class="club-card">
+  <h3>创意智造社</h3>
+  <p><strong>位置</strong> 4#713</p>
+  <p><strong>资源</strong> 一吨 开源硬件</p>
+</div>
 
-### 激光造物社
+<div class="club-card">
+  <h3>激光造物社</h3>
+  <p><strong>位置</strong> 4#703</p>
+  <p><strong>资源</strong> 六台 3D 打印机！</p>
+</div>
 
-- 位置：4#703
+<div class="club-card">
+  <h3>3D 打印社</h3>
+  <p><strong>位置</strong> 4#703</p>
+  <p><strong>资源</strong> 四台 激光切割机！（也许五台？）</p>
+</div>
 
-### 3D 打印社
+</div>
 
-- 位置：4#703
+</div>
+
+<div class="about-col about-col-side">
 
 ## 社活内容
 
-- 欢迎新人提出合理的新社活内容
-
-## 社团资源
-
-### 创意智造社
-
-- 一吨 开源硬件
-
-### 激光造物社
-
-- 六台 3D 打印机！
-
-### 3D 打印社
-
-- 四台 激光切割机！（也许五台？）
+欢迎新人提出合理的新社活内容。
 
 ## 团队成员
 
@@ -75,4 +77,8 @@
 
 请跳转到 [加入我们](/join-us/) 了解详情。
 
----
+</div>
+
+</div>
+
+</div>

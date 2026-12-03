@@ -22,7 +22,7 @@ export default defineConfig({
     ],
     footer: {
       message: '本站点基于 MIT License 发布',
-      copyright: `Copyright © ${new Date().getFullYear()} Club Website`
+      copyright: `Copyright © ${new Date().getFullYear()} PY Anvil`
     },
     search: {
       provider: 'local'
