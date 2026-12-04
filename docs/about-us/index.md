@@ -55,7 +55,7 @@
   <tbody>
     <tr>
       <td>创意智造社</td>
-      <td>氧气</td>
+      <td>干</td>
       <td></td>
       <td rowspan="3">Lirzh</td>
       <td rowspan="3">不填选择</td>
@@ -68,7 +68,7 @@
     <tr>
       <td>3D 打印社</td>
       <td>令习习</td>
-      <td>ina</td>
+      <td>ian</td>
     </tr>
   </tbody>
 </table>
