@@ -226,8 +226,11 @@ figure figcaption {
   max-width: none;
 }
 
+/* 标题按视口宽度自适应，保证任意宽度下都不换行
+   实测：标题单行自然宽度 ≈ 15.85 × 字号，可用宽度 = 视口 - 96px(hero 内边距)
+   故 字号 ≤ (视口 - 96) / 15.85 时始终单行，下面取 0.97 安全系数并封顶 5.2rem */
 .VPHomeHero .name {
-  font-size: 75px;
+  font-size: clamp(1.0625rem, calc(6.12vw - 5.9px), 5.2rem);
   line-height: 1.18;
 }
 
@@ -236,7 +239,6 @@ figure figcaption {
 }
 
 @media (max-width: 640px) {
-  .VPHomeHero .name { font-size: 2.4rem; }
   .VPHomeHero .text { font-size: 1.3rem; }
 }
 
