@@ -69,18 +69,18 @@
 
   --vp-font-family-base: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   --vp-font-family-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-  --nav-c-bg: rgba(236, 239, 244, 0.8);
+  --nav-c-bg: var(--vp-c-bg);
   --vp-c-gutter: rgba(216, 222, 233, 0.5);
   --backdrop-filter: saturate(180%) blur(20px);
 
-  --vp-sidebar-bg: var(--nord5);
+  --vp-sidebar-bg: var(--nord6);
   --vp-sidebar-text: var(--nord1);
   --vp-sidebar-hover-bg: var(--nord4);
   --vp-sidebar-active-text: var(--nord10);
-  --vp-sidebar-active-bg: var(--nord6);
+  --vp-sidebar-active-bg: var(--nord5);
   --vp-sidebar-indicator: var(--nord9);
 
-  --vp-search-btn-bg: var(--nord5);
+  --vp-search-btn-bg: var(--nord6);
   --vp-search-btn-border: var(--nord4);
   --vp-search-icon: var(--nord9);
   --vp-search-text: var(--nord3);
@@ -121,16 +121,16 @@
 
   --vp-home-hero-image-background-image: linear-gradient(-45deg, rgba(143, 188, 187, 0.3) 0%, rgba(46, 52, 64, 0.5) 50%, rgba(129, 161, 193, 0.3) 100%);
 
-  --nav-c-bg: rgba(46, 52, 64, 0.8);
+  --nav-c-bg: var(--vp-c-bg);
   --vp-c-gutter: rgba(76, 86, 106, 0.5);
 
-  --vp-sidebar-bg: var(--nord1);
+  --vp-sidebar-bg: var(--nord0);
   --vp-sidebar-text: var(--nord4);
   --vp-sidebar-hover-bg: var(--nord2);
   --vp-sidebar-active-text: var(--nord8);
-  --vp-sidebar-active-bg: var(--nord0);
+  --vp-sidebar-active-bg: var(--nord1);
 
-  --vp-search-btn-bg: var(--nord1);
+  --vp-search-btn-bg: var(--nord0);
   --vp-search-btn-border: var(--nord3);
   --vp-search-icon: var(--nord8);
   --vp-search-text: var(--nord5);
