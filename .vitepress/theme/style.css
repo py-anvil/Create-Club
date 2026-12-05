@@ -227,17 +227,17 @@ figure figcaption {
 }
 
 .VPHomeHero .name {
-  font-size: 2.9rem;
+  font-size: 3.5rem;
   line-height: 1.18;
 }
 
 .VPHomeHero .text {
-  font-size: 1.5rem;
+  font-size: 1.65rem;
 }
 
 @media (max-width: 640px) {
-  .VPHomeHero .name { font-size: 2.1rem; }
-  .VPHomeHero .text { font-size: 1.25rem; }
+  .VPHomeHero .name { font-size: 2.55rem; }
+  .VPHomeHero .text { font-size: 1.3rem; }
 }
 
 /* 关于我们：三社团卡片网格 */
