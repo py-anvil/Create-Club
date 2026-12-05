@@ -21,8 +21,8 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/py-anvil' }
     ],
     footer: {
-      message: '本站点基于 MIT License 发布',
-      copyright: `Copyright © ${new Date().getFullYear()} PY Anvil`
+      message: 'MIT License',
+      copyright: `Copyright © ${new Date().getFullYear()} All in One`
     },
     search: {
       provider: 'local'
